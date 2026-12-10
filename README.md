@@ -16,6 +16,8 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+![computer](https://64.media.tumblr.com/b3f44ce3e9521a07684c8773f115b093/22f8132deea1f121-50/s1280x1920/5499719af2a7e2a587888acdeab2338bcc004da1.gifv)
+
 </div>
 
 ---
