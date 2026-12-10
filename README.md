@@ -22,7 +22,7 @@
 
 ## About
 
-Software development student with a background in music, sound design and interactive media. I bring a creative and detail-oriented approach to building software, and I am currently expanding my skills into data analysis and machine learning.
+Software development student focused on building clean, well-structured software. Currently developing my skills in programming and database design.
 
 ## Focus
 
@@ -32,10 +32,6 @@ Software development student with a background in music, sound design and intera
 | Data | SQL, Data Analysis, Machine Learning *(in progress)* |
 | Web | HTML, CSS, JavaScript |
 | Tooling | Git, GitHub |
-
-## Background
-
-Before moving into software development, I worked in music, sound design and interactive media, which shaped how I think about structure, detail and user experience.
 
 ## Contact
 
