@@ -1,6 +1,6 @@
 <div align="center">
 
-# Joan
+# Joan Mercè
 
 **Software Development Student · Barcelona**
 
